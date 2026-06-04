@@ -14,6 +14,7 @@
 //! 2. Filewatcher ([filewatcher])
 //! 3. Cron job management ([time])
 //! 4. Stream processing (infinite/finite loop/stream processing, stream multiplexing, etc) ([streams])
+//! 5. State-machine actors with `state_enter` / `postpone` / per-state timeouts ([state_machine])
 //!
 //! NOTE: This crate is still a work-in-progress and more functionality will be
 //! added as time progresses
@@ -51,6 +52,9 @@ pub mod sync;
 
 #[cfg(feature = "watchdog")]
 pub mod watchdog;
+
+#[cfg(feature = "state-machine")]
+pub mod state_machine;
 
 #[cfg(test)]
 pub(crate) mod common_test;

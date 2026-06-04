@@ -19,9 +19,10 @@ time = ["chrono", "cron", "dep:async-trait"]
 streams = ["tokio-stream", "dep:async-trait"]
 sync = []
 watchdog = []
+state-machine = ["dep:async-trait"]
 async-trait = ["dep:async-trait", "ractor/async-trait"]
 
-default = ["filewatcher", "net", "time", "streams", "sync", "watchdog"]
+default = ["filewatcher", "net", "time", "streams", "sync", "watchdog", "state-machine"]
 
 [dependencies]
 # Required dependencies
